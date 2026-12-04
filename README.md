@@ -1,158 +1,86 @@
-# Haq Saathi
+# Haq Saathi (हक्क साथी / हक साथी)
 
-**Know the schemes you qualify for. Check your papers before you apply.**
+**"Know the schemes you qualify for. Check your papers before you apply."**
 
-Haq Saathi is a voice-first AI application that tells citizens which government schemes and scholarships they are eligible for, estimates the benefit they could receive, and identifies document errors that commonly cause rejection. It is built with Google AI Studio and the Gemini API.
+Haq Saathi is a privacy-first, multilingual (English, Marathi, Hindi) government scholarship and farmer welfare discovery platform for Indian citizens.
 
-| | |
-|---|---|
-| **Theme** | Civic and Community Tools |
-| **Live application** | [add link] |
-| **Source code** | [add link] |
-| **Demonstration video** | [add link] |
+## Key Capabilities
+- **Deterministic Eligibility Engine (`/engine`)**: Pure JavaScript rule evaluator (no AI guessing) supporting `AND`, `OR`, `NOT`, `equals`, `in`, `less_than`, `greater_than`, `between`, `boolean`, `contains_any`, and exclusions. Classifies results into **Eligible**, **Potentially Eligible** (when optional info is missing), **Almost Eligible** (single failed condition), **Not Eligible**, and **Unable to Verify**.
+- **PwD, Caste & Merit Independence**: Disability status (`≥40%` / `≥80%`) is evaluated independently of caste and merit so citizens qualify across multiple categories without duplicates.
+- **72 Verified Official Schemes (`/data/schemes`)**: 40 Student Scholarships + 32 Farmer & Rural Welfare Schemes grounded in official portals (`scholarships.gov.in`, `myscheme.gov.in`, `mahadbt2.maharashtra.gov.in`, `pmkisan.gov.in`, `disabilityaffairs.gov.in`, `pmfby.gov.in`, `pmkusum.mnre.gov.in`).
+- **Official Beneficiary Dataset Ranking (`/data/beneficiary-stats.json`)**: Ranks results by eligibility status, open status, official beneficiary uptake dataset tier/count, estimated annual benefit value, and deadline urgency.
+- **End-to-End Encrypted & Privacy-First**:
+  - Anonymous checks run 100% locally in the browser with zero server storage.
+  - Optional saved user profiles are encrypted client-side using Web Crypto API **AES-256-GCM + PBKDF2-SHA256** (`frontend/src/utils/crypto.js`) before transmission or storage.
+  - Never asks for Aadhaar numbers, bank account numbers, OTPs, or document uploads.
+- **Hardened Admin Security**:
+  - Predictable `/admin`, `/adm`, `/api/admin`, and `/api/adm` routes are unconditionally blocked with **404 Not Found** on both frontend and backend.
+  - Scheme governance endpoints exist only at a non-guessable configured slug (`ADMIN_PANEL_SLUG`) protected by `ADMIN_ACCESS_KEY`, timing-safe verification, rate limiting, and signed HMAC-SHA256 bearer tokens.
+- **Gemini Flash Assistant + Google Search Grounding**: Explains schemes, papers, and application steps in the user's selected language via `/api/chat` (API key stays strictly on the backend).
+- **Voice & Accessibility (WCAG AA)**: Web Speech API (`en-IN`, `hi-IN`, `mr-IN`) for form fill, chat input, and card read-aloud; Light/Dark mode, High Contrast mode, adjustable text size (`A / A+ / A++`), and `Noto Sans Devanagari`.
 
----
-
-## 1. Problem Statement
-
-Many eligible citizens do not receive government benefits for two reasons. First, they are unaware of the schemes they qualify for, because information is scattered across portals and written in complex language. Second, their applications are rejected for avoidable document errors, such as an Aadhaar number not linked to a bank account, name mismatches between documents, expired certificates, or missing fields.
-
-Portal rejection messages are generally vague and in English. As a result, farmers, first-generation students, and elderly citizens often depend on intermediaries to understand their entitlements.
-
-## 2. Solution
-
-Haq Saathi is a single application that:
-
-1. Collects basic personal details through a spoken or typed conversation.
-2. Identifies the schemes and scholarships the user is most likely eligible for.
-3. Estimates the benefit amount for each scheme and ranks the results.
-4. Lists the required documents, the place of application, and the common errors that cause rejection.
-5. Reads photographs of the user's documents and flags errors before submission.
-
-The application communicates in Marathi, Hindi, and English.
-
-## 3. Key Features
-
-- **Eligibility matching:** Identifies applicable schemes from the user's profile.
-- **Benefit estimation:** Shows the estimated amount and frequency (one-time, yearly, or monthly), with the official source for each figure.
-- **Multilingual voice interface:** Voice and text input and output in Marathi, Hindi, and English.
-- **Document verification:** Detects name mismatches, expired dates, missing fields, and unreadable scans.
-- **Rejection explainer:** Converts a portal rejection message into a plain-language explanation and the corrective action.
-- **Privacy by design:** No personal data or documents are stored, and Aadhaar numbers are masked.
-
-## 4. Supported Schemes (Version 1)
-
-| Category | Scheme |
-|---|---|
-| Farmers | PM-Kisan, [add others] |
-| Students | [state scholarship], [add others] |
-| Senior citizens | [pension scheme], [add others] |
-
-## 5. System Overview
-
-```
-User input (voice, text, document photo)
-        │
-        ▼
-Gemini: conversational intake and document reading → structured JSON profile
-        │
-        ▼
-Rule engine: eligibility check and benefit calculation (verified rule files)
-        │
-        ▼
-Gemini: plain-language explanation in the user's language, with voice output
-        │
-        ▼
-Ranked schemes, estimated benefits, documents required, and corrective steps
-```
-
-Eligibility decisions and benefit amounts are produced by the rule engine, not by the language model. This keeps the figures consistent and auditable.
-
-## 6. Use of the Gemini API
-
-Haq Saathi uses the Gemini API in five ways:
-
-1. **Conversational intake:** The user speaks or types their details in Marathi, Hindi, or English. Gemini requests any missing information and converts the answers into a structured JSON profile (age, state, occupation, income, category, and so on) using structured output.
-2. **Scheme matching:** A rule engine, not Gemini, checks eligibility and calculates benefit amounts from verified rule files. This keeps the figures accurate and consistent.
-3. **Plain-language explanation:** Gemini presents the results in the user's language: the schemes they qualify for, the estimated benefit, the documents required, and where to apply.
-4. **Document reading (vision):** Gemini reads photographs of documents such as Aadhaar, passbooks, and certificates, and flags errors such as name mismatches or expired dates before the user applies.
-5. **Search grounding:** Gemini checks official government pages so that scheme details remain current, and every result displays its source.
-
-## 7. Technology Stack
-
-| Component | Technology |
-|---|---|
-| AI model | Gemini API (vision, structured output, multilingual generation, search grounding) |
-| Development platform | Google AI Studio |
-| Voice | Browser speech recognition and text-to-speech |
-| Eligibility logic | Rule engine with one JSON rule file per scheme |
-| Frontend | [add framework] |
-| Hosting | [add platform] |
-
-## 8. Project Structure
-
-```
+## Folder Structure
+```text
 haq-saathi/
-├── app/              # Application code
-├── rules/            # One JSON rule file per scheme
-├── prompts/          # System prompts for Gemini
-├── docs/             # Architecture diagram and screenshots
-└── README.md
+├── .env.example
+├── package.json
+├── README.md
+├── data/
+│   ├── README.md
+│   ├── beneficiary-stats.json
+│   └── schemes/              # 72 verified JSON scheme files
+├── engine/
+│   ├── deadlines.js
+│   ├── evaluator.js
+│   ├── ranker.js
+│   └── evaluator.test.js
+├── scripts/
+│   ├── audit-schemes.mjs     # Flags schemes >30 days old & validates schema
+│   └── generate-schemes.mjs
+├── backend/
+│   ├── server.js
+│   ├── middleware/
+│   ├── routes/
+│   ├── services/
+│   └── tests/security.test.js
+└── frontend/
+    ├── index.html
+    ├── vite.config.js
+    ├── public/sw.js          # Offline cache for loaded pages & scheme JSON
+    └── src/
 ```
 
-## 9. Adding a New Scheme
+## Setup & Running Locally
 
-Each scheme is defined in a single file in `rules/`. No application code changes are required.
+1. **Install dependencies**:
+   ```bash
+   npm --prefix backend install
+   npm --prefix frontend install
+   ```
+2. **Configure environment**:
+   ```bash
+   cp .env.example .env
+   ```
+   Fill in `GEMINI_API_KEY` (for live Gemini Flash + Google Search grounding), `SESSION_SECRET`, and optionally `ADMIN_PANEL_SLUG` + `ADMIN_ACCESS_KEY` (never `admin` or `adm`).
+3. **Run unit & security tests**:
+   ```bash
+   npm test
+   ```
+4. **Audit scheme freshness (>30 days) and schema**:
+   ```bash
+   npm run audit:schemes
+   ```
+5. **Run backend and frontend in development**:
+   ```bash
+   npm run dev:backend
+   npm run dev:frontend
+   ```
+6. **Build for production**:
+   ```bash
+   npm run build
+   npm run start:backend
+   ```
 
-```json
-{
-  "scheme_id": "example-scheme",
-  "name": "Example Scheme",
-  "category": "farmers",
-  "eligibility": [
-    { "field": "occupation", "operator": "equals", "value": "farmer" },
-    { "field": "annual_family_income", "operator": "less_than", "value": 800000 }
-  ],
-  "benefit": { "amount": 6000, "frequency": "yearly" },
-  "documents_required": ["Aadhaar", "Land record", "Bank passbook"],
-  "common_errors": ["Aadhaar not linked to bank account", "Name mismatch"],
-  "apply_at": "Official portal or CSC centre",
-  "source_url": "[official scheme link]"
-}
-```
-
-The values above are illustrative. Each rule file must be verified against the official scheme guidelines before use.
-
-## 10. Privacy and Security
-
-- Aadhaar numbers are masked after extraction.
-- Documents and personal details are processed within the session and are not stored.
-- The application does not submit any application on the user's behalf.
-- Each result displays its official source so the user can verify it.
-
-## 11. Limitations
-
-- Estimated benefits are indicative. The official portal and issuing authority are the final authority on eligibility and amounts.
-- Scheme rules vary by state and change over time. Version 1 covers a limited set of schemes and states.
-- Document extraction depends on image quality, and the application requests a clearer photograph when a field is unreadable.
-
-## 12. Roadmap
-
-- Additional schemes, states, and regional languages
-- Offline-friendly mode
-- Dashboard for CSC operators and scholarship cells
-- WhatsApp interface
-
-## 13. Getting Started
-
-1. Clone the repository: `git clone [repository link]`
-2. Configure the Gemini API key: `[describe, for example a .env file]`
-3. Run the application: `[add command]`
-
-## 14. Team
-
-[Name, role]
-
-## 15. License
-
-[Add license, for example MIT]
+## Deployment
+- **Single-server (Render / Railway / Fly.io / Cloud Run)**: Run `npm run build` so `frontend/dist` is generated, then start `node backend/server.js` (which serves both `/api/*` and the built SPA with HTTPS termination at the platform edge).
+- **Split hosting (Vercel + Node/Firebase Functions)**: Deploy `frontend/` to Vercel (`npm run build`, output `dist`) and `backend/` to Node hosting or Firebase Functions, setting `FRONTEND_ORIGIN` and `VITE_API_BASE` accordingly.
