@@ -1,0 +1,146 @@
+{
+  "id": "gj-mysy",
+  "name": {
+    "en": "Mukhyamantri Yuva Swavalamban Yojana (MYSY), Gujarat",
+    "mr": "मुख्यमंत्री युवा स्वावलंबन योजना (MYSY), गुजरात",
+    "hi": "मुख्यमंत्री युवा स्वावलंबन योजना (MYSY), गुजरात"
+  },
+  "level": "state",
+  "state": "Gujarat",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "merit",
+    "general"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Education Department, Government of Gujarat",
+  "description": {
+    "en": "Tuition fee, hostel and book assistance for Gujarat students with 80+ percentile in Class 10/12 joining diploma, degree or professional courses.",
+    "mr": "१०वी/१२वीत ८०+ पर्सेंटाइल असलेल्या गुजरातच्या विद्यार्थ्यांना शुल्क, वसतिगृह व पुस्तक सहाय्य.",
+    "hi": "कक्षा 10/12 में 80+ पर्सेंटाइल वाले गुजरात के छात्रों को शुल्क, छात्रावास और पुस्तक सहायता।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 600000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "iti_diploma",
+          "ug",
+          "professional"
+        ],
+        "label": {
+          "en": "Joining diploma, degree or professional course",
+          "mr": "पदविका, पदवी किंवा व्यावसायिक अभ्यासक्रम",
+          "hi": "डिप्लोमा, डिग्री या व्यावसायिक पाठ्यक्रम"
+        }
+      },
+      {
+        "field": "last_exam_percentage",
+        "operator": "greater_than_or_equal",
+        "value": 80,
+        "label": {
+          "en": "80 percentile or more in Class 10/12 (approx. 80%; check MYSY rules)",
+          "mr": "१०वी/१२वीत ८० पर्सेंटाइल किंवा अधिक",
+          "hi": "10वीं/12वीं में 80 पर्सेंटाइल या अधिक"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 50000,
+    "min": 25000,
+    "max": 200000,
+    "frequency": "annual",
+    "calculation_method": "Tuition fee assistance (50% of fees up to course caps: ~₹25,000 diploma, ₹50,000 degree, ₹2 lakh medical) + hostel and book grants",
+    "notes": {
+      "en": "Covers part of tuition fees (caps by course) plus hostel and book grants. Renew every year.",
+      "mr": "शुल्काचा काही भाग + वसतिगृह व पुस्तक अनुदान. दरवर्षी नूतनीकरण.",
+      "hi": "शुल्क का भाग + छात्रावास और पुस्तक अनुदान। हर वर्ष नवीनीकरण।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": null,
+    "uptake_tier": "high",
+    "dataset_source": "https://mysy.guj.nic.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "State Domicile Certificate",
+      "mr": "रहिवासी दाखला (Domicile)",
+      "hi": "निवास प्रमाण पत्र (Domicile)"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply on mysy.guj.nic.in and get documents verified at a MYSY help centre.",
+    "mr": "mysy.guj.nic.in वर अर्ज करा.",
+    "hi": "mysy.guj.nic.in पर आवेदन करें।"
+  },
+  "official_url": "https://mysy.guj.nic.in/",
+  "guidelines_url": "https://mysy.guj.nic.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Usually August – November; check mysy.guj.nic.in"
+  },
+  "is_active": true,
+  "verification_status": "partial",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://mysy.guj.nic.in/",
+    "https://myscheme.gov.in/schemes/mysy"
+  ]
+}

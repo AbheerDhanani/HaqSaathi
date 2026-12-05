@@ -1,0 +1,150 @@
+{
+  "id": "pvt-kotak-kanya",
+  "name": {
+    "en": "Kotak Kanya Scholarship",
+    "mr": "कोटक कन्या शिष्यवृत्ती",
+    "hi": "कोटक कन्या छात्रवृत्ति"
+  },
+  "level": "private",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "merit",
+    "income"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Kotak Education Foundation (private)",
+  "description": {
+    "en": "₹1.5 lakh a year for girls with 75%+ in Class 12 joining professional degrees (engineering, MBBS, law, design, architecture, BS-MS) from families earning under ₹6 lakh.",
+    "mr": "१२वीत ७५%+ व ₹६ लाखांपेक्षा कमी उत्पन्न असलेल्या व्यावसायिक पदवी घेणाऱ्या मुलींना दरवर्षी ₹१.५ लाख.",
+    "hi": "12वीं में 75%+ और ₹6 लाख से कम आय वाली व्यावसायिक डिग्री की छात्राओं को ₹1.5 लाख प्रति वर्ष।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 600000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "gender",
+        "operator": "equals",
+        "value": "female",
+        "label": {
+          "en": "Girl student",
+          "mr": "विद्यार्थिनी",
+          "hi": "छात्रा"
+        }
+      },
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "professional",
+          "ug"
+        ],
+        "label": {
+          "en": "First year of a professional degree at a NIRF/NAAC-accredited institute",
+          "mr": "व्यावसायिक पदवीचे पहिले वर्ष",
+          "hi": "व्यावसायिक डिग्री का प्रथम वर्ष"
+        }
+      },
+      {
+        "field": "last_exam_percentage",
+        "operator": "greater_than_or_equal",
+        "value": 75,
+        "label": {
+          "en": "At least 75% in the last exam",
+          "mr": "मागील परीक्षेत किमान 75%",
+          "hi": "पिछली परीक्षा में कम से कम 75%"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 150000,
+    "min": 150000,
+    "max": 150000,
+    "frequency": "annual",
+    "calculation_method": "₹1.5 lakh per year till graduation",
+    "notes": {
+      "en": "₹1.5 lakh/year until the degree ends; 500 new scholars in 2026-27.",
+      "mr": "पदवी पूर्ण होईपर्यंत दरवर्षी ₹१.५ लाख.",
+      "hi": "डिग्री पूरी होने तक ₹1.5 लाख प्रति वर्ष।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": null,
+    "uptake_tier": "medium",
+    "dataset_source": "https://scholarships.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Income proof: income certificate, Form 16 / salary slips or ITR (plain-paper self-declaration not accepted)",
+      "mr": "उत्पन्नाचा पुरावा: उत्पन्न दाखला, फॉर्म १६ / पगार पावती किंवा ITR",
+      "hi": "आय प्रमाण: आय प्रमाण पत्र, फॉर्म 16 / वेतन पर्ची या ITR"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply via kotakeducationfoundation.org (Kotak Kanya) during the yearly window.",
+    "mr": "kotakeducationfoundation.org वर अर्ज करा.",
+    "hi": "kotakeducationfoundation.org पर आवेदन करें।"
+  },
+  "official_url": "https://kotakeducationfoundation.org/",
+  "guidelines_url": "https://kotakeducationfoundation.org/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Usually June – September"
+  },
+  "is_active": true,
+  "verification_status": "partial",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://kotakeducationfoundation.org/",
+    "https://news.careers360.com/kotak-kanya-scholarship-2026-provide-rs-15-lakh-year-girl-scholars-from-low-income-families-financial-support-students-eligibility"
+  ]
+}

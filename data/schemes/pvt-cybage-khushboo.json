@@ -1,0 +1,144 @@
+{
+  "id": "pvt-cybage-khushboo",
+  "name": {
+    "en": "CybageKhushboo Annual Scholarship Program",
+    "mr": "सायबेज खुशबू वार्षिक शिष्यवृत्ती",
+    "hi": "साइबेज खुशबू वार्षिक छात्रवृत्ति"
+  },
+  "level": "private",
+  "state": [
+    "Maharashtra",
+    "Gujarat",
+    "Telangana"
+  ],
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "merit",
+    "income"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Cybage Khushboo Charitable Trust (private)",
+  "description": {
+    "en": "For first-year professional-course students (engineering, medical, pharmacy, nursing, management) from low-income families in Pune, PCMC, Nashik, Ahilyanagar, Ahmedabad, Gandhinagar and Hyderabad.",
+    "mr": "पुणे, पिंपरी-चिंचवड, नाशिक, अहिल्यानगर, अहमदाबाद, गांधीनगर, हैदराबाद येथील अल्प उत्पन्न कुटुंबातील व्यावसायिक अभ्यासक्रमाच्या पहिल्या वर्षातील विद्यार्थ्यांसाठी.",
+    "hi": "पुणे, PCMC, नासिक, अहिल्यानगर, अहमदाबाद, गांधीनगर और हैदराबाद के कम आय वाले परिवारों के व्यावसायिक पाठ्यक्रम प्रथम वर्ष के छात्रों के लिए।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 500000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "professional",
+          "ug"
+        ],
+        "label": {
+          "en": "First year of engineering, medical, pharmacy, nursing or management degree",
+          "mr": "अभियांत्रिकी/वैद्यकीय/औषधनिर्माण/नर्सिंग/व्यवस्थापन पहिले वर्ष",
+          "hi": "इंजीनियरिंग/मेडिकल/फार्मेसी/नर्सिंग/प्रबंधन प्रथम वर्ष"
+        }
+      },
+      {
+        "field": "last_exam_percentage",
+        "operator": "greater_than_or_equal",
+        "value": 60,
+        "label": {
+          "en": "At least 60% in the last exam",
+          "mr": "मागील परीक्षेत किमान 60%",
+          "hi": "पिछली परीक्षा में कम से कम 60%"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": null,
+    "min": null,
+    "max": null,
+    "frequency": "annual",
+    "calculation_method": "Covers part of the college fees, renewed yearly on performance",
+    "notes": {
+      "en": "Fee support decided after interview and home visit; 60%+ in Class 10 and 12 required. Only for listed cities.",
+      "mr": "मुलाखत व गृहभेटीनंतर शुल्क सहाय्य.",
+      "hi": "साक्षात्कार और गृह भेंट के बाद शुल्क सहायता।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": null,
+    "uptake_tier": "medium",
+    "dataset_source": "https://scholarships.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Income proof: income certificate, Form 16 / salary slips or ITR (plain-paper self-declaration not accepted)",
+      "mr": "उत्पन्नाचा पुरावा: उत्पन्न दाखला, फॉर्म १६ / पगार पावती किंवा ITR",
+      "hi": "आय प्रमाण: आय प्रमाण पत्र, फॉर्म 16 / वेतन पर्ची या ITR"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply on the CybageKhushboo portal when the yearly program opens (usually July–August); shortlisted students are interviewed.",
+    "mr": "वार्षिक कार्यक्रम सुरू झाल्यावर CybageKhushboo पोर्टलवर अर्ज करा.",
+    "hi": "वार्षिक कार्यक्रम खुलने पर CybageKhushboo पोर्टल पर आवेदन करें।"
+  },
+  "official_url": "https://www.cybage.com/node/607",
+  "guidelines_url": "https://www.cybage.com/node/607",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Usually July – August"
+  },
+  "is_active": true,
+  "verification_status": "partial",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.cybage.com/node/607",
+    "https://www.buddy4study.com/scholarship/cybagekhushboo-annual-scholarship-program"
+  ]
+}

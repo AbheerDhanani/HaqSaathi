@@ -1,0 +1,36 @@
+{
+  "users": {
+    "ishaanexpert@gmail.com": {
+      "email": "ishaanexpert@gmail.com",
+      "createdAt": "2026-12-04T18:49:18.288Z",
+      "encryptedProfile": {
+        "alg": "AES-256-GCM",
+        "kdf": "PBKDF2-SHA256",
+        "iterations": 120000,
+        "salt": "7Ept1DNZcP3fWywePk1epg==",
+        "iv": "53Pag1bvYL5eZmpQ",
+        "ciphertext": "6krYwoD4pfgUUQcmsI0ZAMluwX5YjssdbsnGeW/FeYd39v8GXWJh3ZfkGKInVuXU6xYOosf5FDUaMxiOz1TrQvHkCRuXY5iSZ/dP2PyFj2z0jFj3yJl0UZqu7ipweKgQ+cmvCZALr9IlXGxsgsLFt9wvxHj5qMpizqaXGewJ24RoIHG3kC71vbEn2Gfw7nnM8bLx01/JGjojxJ16Rm6AEqeUX1bPwGO2lj7/g0FYDLKeVkIrD87/wWa3iAUSxmWeOcbfS4tuUCVkiXI1d9SnbfjUKQYrrql7rZfuvDccSQRqspmR61sMqjlZgR501dTRBqOsch+/LFONK/rOYvfHBYWByo5udAsdtb1RN1zw2fMGZGfXZDPU8sCK0Qj0vHVSjZ4400rbngUg0drnPgcif8ePrj3a+x3WJHZNj7PWExFym9AArQzR8qmxzdOAQgO7g4I4oh5hd735phVU7Fawf7wS8IkKtdFd9UU/YmoeCdN34y1tRL9oZnIP1ZO/YmsSyGWyOJJy9bTwN/wVMQfVFSmIbaa5ar6KRAwUtcKfsMtDyE2Prt4hLj0kpYv3un9s8YHoGeV02aJBrAk80KGRONO6UnezvKlOdve5lt2Ad4JyahEYpF16y/KMWx5deZzCXpNULtMzPt3xpw7H0WR3rtxbqhGpDiw8JBFJwuDdt0Fek9UX5jLuzT+Y73AODTmZN4ZlL6ZL14s3w0vNGhVN3X9kbF6LNTPIw7L2stM9r7UKkk8WgX4BFoHnMTiXhl6U5aXIy1KUYQOHqAf0QAlMo58FNhnN0t56afH+Hj0owDbKw8CgdxPAO753j+VbWGcJlRRDO+7SsyrLj46LxCusnFYoIv9J6/cFazHmLCLqv9pG1JYaci16+iufKqMZSeMAXdDHkFYwJ1//cnF1HxPU9A/tTg2f4XKYGAl6Vfyx+GDm66jI5KjR8Iyq8ARkJZk0RgcRv0FhHxf0nj2xnmOuhSOy8iNPDI6ML/k4tPZ7INHBpMekvG+offu+9odO5QHxZgi5oyIPL5eVkoKrVtQUo9jwI41l2BJwg9QhMX4YuiMiAOGbyVdeEZABg8eheyvUw9FGOF3KTzIWgptdd6A8NNDVk4fflEDZSLB89UtIEv9Y97kCWHrbAgY=",
+        "encryptedAt": "2026-12-04T18:49:40.740Z"
+      },
+      "bookmarks": [],
+      "matchedSchemeIds": [
+        "nsp-post-matric-st",
+        "nsp-post-matric-pwd",
+        "mh-pwd-post-matric",
+        "aicte-saksham",
+        "nsp-post-matric-minority",
+        "nsp-mcm-minority"
+      ],
+      "remindersOptIn": false,
+      "lang": "en",
+      "updatedAt": "2026-12-04T18:49:40.761Z"
+    }
+  },
+  "magicTokens": {
+    "ed08e07578ae9ff2b21c3ca84032cd27d1e2d4cb1e8f9f19": {
+      "email": "ishaanexpert@gmail.com",
+      "expiresAt": 1796411058282
+    }
+  },
+  "reminderLogs": []
+}

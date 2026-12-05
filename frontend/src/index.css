@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Softer, layered elevation used by cards (shadow-sm) and hovered/raised surfaces (shadow-md) */
+@theme {
+  --shadow-sm: 0 1px 2px 0 rgb(16 32 29 / 0.05), 0 4px 14px -6px rgb(16 32 29 / 0.10);
+  --shadow-md: 0 2px 4px 0 rgb(16 32 29 / 0.06), 0 10px 24px -8px rgb(16 32 29 / 0.18);
+}
+
+/* Tailwind v4 makes un-coloured borders use currentColor (near-black text / white in dark mode).
+   Restore a calm, theme-aware default so every border, divider and outline stays consistent. */
+@layer base {
+  *,
+  ::before,
+  ::after,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: var(--border-subtle, currentColor);
+  }
+}
+
+:root {
+  --bg-page: #f7f4ec;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efe9dc;
+  --bg-tint-teal: #e7f4f1;
+  --bg-tint-amber: #fef3e2;
+  --text-primary: #10201d;
+  --text-secondary: #344743;
+  --border-subtle: #d4ccbb;
+  --border-strong: #a39880;
+  --border-divider: #e4ddcf;
+  --accent-teal: #0b4f43;
+  --accent-teal-hover: #083c33;
+  --accent-saffron: #c25710;
+  --accent-saffron-soft: #fde7d2;
+}
+
+.dark {
+  --bg-page: #0c1412;
+  --bg-surface: #14201d;
+  --bg-subtle: #1d2d29;
+  --bg-tint-teal: #12332c;
+  --bg-tint-amber: #332211;
+  --text-primary: #f4f7f5;
+  --text-secondary: #c5d4cf;
+  --border-subtle: #36514a;
+  --border-strong: #56786e;
+  --border-divider: #263a35;
+  --accent-teal: #28a389;
+  --accent-teal-hover: #34b89c;
+  --accent-saffron: #f08c3a;
+  --accent-saffron-soft: #3a2310;
+}
+
+html.high-contrast {
+  --bg-page: #ffffff;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efefef;
+  --bg-tint-teal: #e6f7f2;
+  --bg-tint-amber: #fff4cc;
+  --text-primary: #000000;
+  --text-secondary: #000000;
+  --border-subtle: #000000;
+  --border-strong: #000000;
+  --border-divider: #000000;
+}
+
+html.dark.high-contrast {
+  --bg-page: #000000;
+  --bg-surface: #000000;
+  --bg-subtle: #141414;
+  --bg-tint-teal: #0a2922;
+  --bg-tint-amber: #291c00;
+  --text-primary: #ffffff;
+  --text-secondary: #ffffff;
+  --border-subtle: #ffffff;
+  --border-strong: #ffffff;
+  --border-divider: #ffffff;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: auto;
+}
+
+html[data-text-size="large"] {
+  font-size: 18px;
+}
+
+html[data-text-size="xl"] {
+  font-size: 20px;
+}
+
+/* Strictly disable animations and transitions for senior citizens & low-literacy accessibility */
+*,
+*::before,
+*::after {
+  animation: none !important;
+  transition: none !important;
+  scroll-behavior: auto !important;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  line-height: 1.55;
+}
+
+/* Crisp, unmistakable focus rings for keyboard & screen reader navigation */
+*:focus-visible {
+  outline: 3px solid #d97706;
+  outline-offset: 2px;
+}
+
+html.high-contrast *:focus-visible {
+  outline: 4px solid #ffcc00;
+  outline-offset: 2px;
+}
+
+/* Dark mode: shadows need more depth to read against near-black pages */
+.dark .shadow-sm {
+  box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.35), 0 6px 16px -8px rgb(0 0 0 / 0.55);
+}
+.dark .shadow-md,
+.dark .hover\:shadow-md:hover {
+  box-shadow: 0 2px 4px 0 rgb(0 0 0 / 0.4), 0 12px 28px -10px rgb(0 0 0 / 0.7);
+}
+
+/* High contrast: rely on solid borders, not soft shadows */
+html.high-contrast .shadow-sm,
+html.high-contrast .shadow-md,
+html.high-contrast .hover\:shadow-md:hover {
+  box-shadow: none;
+}
+
+/* Tactile crisp card and button utility helpers */
+.crisp-card {
+  background-color: var(--bg-surface);
+  border: 2px solid var(--border-subtle);
+  border-radius: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+/* Thin, quiet separators inside cards (header/body/footer splits) */
+.soft-divider {
+  border-color: var(--border-divider) !important;
+}
+
+.crisp-btn-primary {
+  background-color: var(--accent-teal);
+  color: #ffffff;
+  border: 2px solid var(--accent-teal);
+  box-shadow: 0 3px 0 0 rgba(8, 60, 51, 0.35);
+}
+
+.crisp-btn-primary:hover {
+  background-color: var(--accent-teal-hover);
+  border-color: var(--accent-teal-hover);
+}
+
+.crisp-btn-primary:active {
+  box-shadow: none;
+}
+
+/* Consistent, touch-friendly selects (native ones rendered small on some browsers).
+   Kept in the base layer so component utility classes can still override it. */
+@layer base {
+  select {
+    appearance: none;
+    -webkit-appearance: none;
+    min-height: 44px;
+    padding-right: 2.25rem !important;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23617570' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 1rem;
+    color: var(--text-primary);
+  }
+}
+

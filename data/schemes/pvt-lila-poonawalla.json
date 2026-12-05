@@ -1,0 +1,156 @@
+{
+  "id": "pvt-lila-poonawalla",
+  "name": {
+    "en": "Lila Poonawalla Foundation Scholarship (Girls)",
+    "mr": "लीला पूनावाला फाउंडेशन शिष्यवृत्ती (मुली)",
+    "hi": "लीला पूनावाला फाउंडेशन छात्रवृत्ति (छात्राएँ)"
+  },
+  "level": "private",
+  "state": [
+    "Maharashtra",
+    "Telangana",
+    "Karnataka"
+  ],
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "merit",
+    "income",
+    "general"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Lila Poonawalla Foundation (private)",
+  "description": {
+    "en": "Scholarships for girls starting graduation or post-graduation in Pune, Wardha, Amravati, Hyderabad or Bengaluru, from low-income families.",
+    "mr": "पुणे, वर्धा, अमरावती, हैदराबाद, बेंगळुरू येथे पदवी/पदव्युत्तर प्रवेश घेणाऱ्या अल्प उत्पन्न कुटुंबातील मुलींसाठी.",
+    "hi": "पुणे, वर्धा, अमरावती, हैदराबाद या बेंगलुरु में स्नातक/स्नातकोत्तर शुरू करने वाली कम आय परिवारों की छात्राओं के लिए।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 350000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "gender",
+        "operator": "equals",
+        "value": "female",
+        "label": {
+          "en": "Girl student",
+          "mr": "विद्यार्थिनी",
+          "hi": "छात्रा"
+        }
+      },
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "ug",
+          "pg",
+          "professional"
+        ],
+        "label": {
+          "en": "First year of UG or PG in a college in the listed districts",
+          "mr": "सूचीतील जिल्ह्यात पदवी/पदव्युत्तर पहिले वर्ष",
+          "hi": "सूचीबद्ध जिलों में UG/PG प्रथम वर्ष"
+        }
+      },
+      {
+        "field": "last_exam_percentage",
+        "operator": "greater_than_or_equal",
+        "value": 70,
+        "label": {
+          "en": "At least 70% in the last exam",
+          "mr": "मागील परीक्षेत किमान 70%",
+          "hi": "पिछली परीक्षा में कम से कम 70%"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": null,
+    "min": null,
+    "max": null,
+    "frequency": "annual",
+    "calculation_method": "Fee support plus mentoring, renewed yearly",
+    "notes": {
+      "en": "Covers fees with mentoring and training. 70%+ in Class 10 and 12 for engineering track. ₹300 registration fee reported.",
+      "mr": "शुल्क सहाय्य व मार्गदर्शन.",
+      "hi": "शुल्क सहायता और मार्गदर्शन।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": null,
+    "uptake_tier": "medium",
+    "dataset_source": "https://scholarships.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Income proof: income certificate, Form 16 / salary slips or ITR (plain-paper self-declaration not accepted)",
+      "mr": "उत्पन्नाचा पुरावा: उत्पन्न दाखला, फॉर्म १६ / पगार पावती किंवा ITR",
+      "hi": "आय प्रमाण: आय प्रमाण पत्र, फॉर्म 16 / वेतन पर्ची या ITR"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Register on lpfscholarship.com when the window opens (usually August), then attend the selection process.",
+    "mr": "lpfscholarship.com वर नोंदणी करा.",
+    "hi": "lpfscholarship.com पर पंजीकरण करें।"
+  },
+  "official_url": "https://www.lpfscholarship.com/",
+  "guidelines_url": "https://www.lpfscholarship.com/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Usually August – January"
+  },
+  "is_active": true,
+  "verification_status": "partial",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.lpfscholarship.com/",
+    "https://www.coeptech.ac.in/wp-content/uploads/2026/08/ilovepdf_merged-1_compressed.pdf"
+  ]
+}

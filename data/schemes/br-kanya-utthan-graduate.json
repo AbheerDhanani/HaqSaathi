@@ -1,0 +1,140 @@
+{
+  "id": "br-kanya-utthan-graduate",
+  "name": {
+    "en": "Mukhyamantri Kanya Utthan Yojana (Graduation Incentive), Bihar",
+    "mr": "मुख्यमंत्री कन्या उत्थान योजना (पदवी प्रोत्साहन), बिहार",
+    "hi": "मुख्यमंत्री कन्या उत्थान योजना (स्नातक प्रोत्साहन), बिहार"
+  },
+  "level": "state",
+  "state": "Bihar",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "general"
+  ],
+  "benefit_type": "incentive",
+  "ministry": "Education Department, Government of Bihar",
+  "description": {
+    "en": "One-time ₹50,000 to Bihar girls who complete graduation from a recognised university.",
+    "mr": "मान्यताप्राप्त विद्यापीठातून पदवी पूर्ण करणाऱ्या बिहारच्या मुलींना एकदाच ₹५०,०००.",
+    "hi": "मान्यता प्राप्त विश्वविद्यालय से स्नातक पूरा करने वाली बिहार की छात्राओं को एकमुश्त ₹50,000।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": null,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "gender",
+        "operator": "equals",
+        "value": "female",
+        "label": {
+          "en": "Girl student",
+          "mr": "विद्यार्थिनी",
+          "hi": "छात्रा"
+        }
+      },
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "ug",
+          "pg",
+          "professional"
+        ],
+        "label": {
+          "en": "Completed (or completing) graduation from a recognised university",
+          "mr": "मान्यताप्राप्त विद्यापीठातून पदवी पूर्ण",
+          "hi": "मान्यता प्राप्त विश्वविद्यालय से स्नातक पूर्ण"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 50000,
+    "min": 50000,
+    "max": 50000,
+    "frequency": "one-time",
+    "calculation_method": "One-time ₹50,000 after graduation result",
+    "notes": {
+      "en": "One-time ₹50,000 by DBT after graduation. Check the current Medhasoft notice for marital-status rules.",
+      "mr": "पदवीनंतर एकदाच ₹५०,०००.",
+      "hi": "स्नातक के बाद एकमुश्त ₹50,000।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 150000,
+    "uptake_tier": "high",
+    "dataset_source": "https://medhasoft.bihar.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "State Domicile Certificate",
+      "mr": "रहिवासी दाखला (Domicile)",
+      "hi": "निवास प्रमाण पत्र (Domicile)"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    },
+    {
+      "en": "Graduation marksheet / provisional certificate",
+      "mr": "पदवी गुणपत्रिका / तात्पुरते प्रमाणपत्र",
+      "hi": "स्नातक अंकपत्र / प्रोविजनल प्रमाण पत्र"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply on medhasoft.bihar.gov.in when the graduation incentive window opens.",
+    "mr": "medhasoft.bihar.gov.in वर अर्ज करा.",
+    "hi": "medhasoft.bihar.gov.in पर आवेदन करें।"
+  },
+  "official_url": "https://medhasoft.bihar.gov.in/",
+  "guidelines_url": "https://medhasoft.bihar.gov.in/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Windows open after university results; check medhasoft.bihar.gov.in"
+  },
+  "is_active": true,
+  "verification_status": "partial",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://medhasoft.bihar.gov.in/",
+    "https://www.myscheme.gov.in/schemes/mbspy"
+  ]
+}
