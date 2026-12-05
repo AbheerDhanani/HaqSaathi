@@ -1,0 +1,144 @@
+{
+  "id": "pvt-hdfc-parivartan-ecss",
+  "name": {
+    "en": "HDFC Bank Parivartan's ECSS Programme",
+    "mr": "HDFC बँक परिवर्तन ECSS शिष्यवृत्ती",
+    "hi": "HDFC बैंक परिवर्तन ECSS छात्रवृत्ति"
+  },
+  "level": "private",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "income",
+    "general"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "HDFC Bank Parivartan (CSR, private)",
+  "description": {
+    "en": "For students from Class 1 to PG with 55%+ marks and family income up to ₹2.5 lakh, with priority for families in crisis.",
+    "mr": "५५%+ गुण व ₹२.५ लाख उत्पन्नापर्यंतच्या शालेय ते पदव्युत्तर विद्यार्थ्यांसाठी.",
+    "hi": "55%+ अंक और ₹2.5 लाख तक आय वाले कक्षा 1 से PG तक के छात्रों के लिए।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 250000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "class_9_10",
+          "class_11_12",
+          "iti_diploma",
+          "ug",
+          "pg",
+          "professional"
+        ],
+        "label": {
+          "en": "Studying in school, diploma/ITI, UG or PG",
+          "mr": "शाळा, पदविका/ITI, पदवी किंवा पदव्युत्तर",
+          "hi": "स्कूल, डिप्लोमा/ITI, UG या PG"
+        }
+      },
+      {
+        "field": "last_exam_percentage",
+        "operator": "greater_than_or_equal",
+        "value": 55,
+        "label": {
+          "en": "At least 55% in the last exam",
+          "mr": "मागील परीक्षेत किमान 55%",
+          "hi": "पिछली परीक्षा में कम से कम 55%"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 30000,
+    "min": 15000,
+    "max": 75000,
+    "frequency": "one-time",
+    "calculation_method": "₹15,000 (school) to ₹75,000 (professional PG) depending on level",
+    "notes": {
+      "en": "₹15,000–₹75,000 one-time depending on class/course.",
+      "mr": "वर्गानुसार ₹१५,०००–₹७५,०००.",
+      "hi": "कक्षा/पाठ्यक्रम अनुसार ₹15,000–₹75,000।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": null,
+    "uptake_tier": "medium",
+    "dataset_source": "https://scholarships.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Income proof: income certificate, Form 16 / salary slips or ITR (plain-paper self-declaration not accepted)",
+      "mr": "उत्पन्नाचा पुरावा: उत्पन्न दाखला, फॉर्म १६ / पगार पावती किंवा ITR",
+      "hi": "आय प्रमाण: आय प्रमाण पत्र, फॉर्म 16 / वेतन पर्ची या ITR"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply through the official ECSS page (via Buddy4Study) during the yearly window.",
+    "mr": "अधिकृत ECSS पृष्ठावर अर्ज करा.",
+    "hi": "आधिकारिक ECSS पेज पर आवेदन करें।"
+  },
+  "official_url": "https://www.buddy4study.com/article/parivartan-ecss-programme",
+  "guidelines_url": "https://www.buddy4study.com/article/parivartan-ecss-programme",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "2026-27 deadline reported as 15 – 31 Dec 2026; confirm on the official page"
+  },
+  "is_active": true,
+  "verification_status": "partial",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://www.buddy4study.com/article/parivartan-ecss-programme",
+    "https://school.careers360.com/articles/hdfc-parivartan-ecss-programme-2026"
+  ]
+}

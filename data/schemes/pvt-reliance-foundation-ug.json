@@ -1,0 +1,140 @@
+{
+  "id": "pvt-reliance-foundation-ug",
+  "name": {
+    "en": "Reliance Foundation Undergraduate Scholarship",
+    "mr": "रिलायन्स फाउंडेशन पदवी शिष्यवृत्ती",
+    "hi": "रिलायंस फाउंडेशन स्नातक छात्रवृत्ति"
+  },
+  "level": "private",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "merit",
+    "income"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Reliance Foundation (private)",
+  "description": {
+    "en": "Up to ₹2 lakh over the degree for first-year UG students with 60%+ in Class 12 and household income under ₹15 lakh (priority under ₹2.5 lakh).",
+    "mr": "१२वीत ६०%+ व उत्पन्न ₹१५ लाखांपेक्षा कमी असलेल्या पदवी पहिल्या वर्षाच्या विद्यार्थ्यांना ₹२ लाखांपर्यंत.",
+    "hi": "12वीं में 60%+ और आय ₹15 लाख से कम वाले UG प्रथम वर्ष छात्रों को ₹2 लाख तक।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 1500000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "ug",
+          "professional"
+        ],
+        "label": {
+          "en": "First year of a full-time UG degree",
+          "mr": "पूर्णवेळ पदवीचे पहिले वर्ष",
+          "hi": "पूर्णकालिक UG का प्रथम वर्ष"
+        }
+      },
+      {
+        "field": "last_exam_percentage",
+        "operator": "greater_than_or_equal",
+        "value": 60,
+        "label": {
+          "en": "At least 60% in the last exam",
+          "mr": "मागील परीक्षेत किमान 60%",
+          "hi": "पिछली परीक्षा में कम से कम 60%"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 200000,
+    "min": null,
+    "max": 200000,
+    "frequency": "one-time",
+    "calculation_method": "Up to ₹2 lakh over the whole degree",
+    "notes": {
+      "en": "Up to ₹2 lakh across the degree; aptitude test required.",
+      "mr": "संपूर्ण पदवीसाठी ₹२ लाखांपर्यंत; अभियोग्यता चाचणी.",
+      "hi": "पूरी डिग्री के लिए ₹2 लाख तक; एप्टीट्यूड टेस्ट अनिवार्य।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": null,
+    "uptake_tier": "medium",
+    "dataset_source": "https://scholarships.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Income proof: income certificate, Form 16 / salary slips or ITR (plain-paper self-declaration not accepted)",
+      "mr": "उत्पन्नाचा पुरावा: उत्पन्न दाखला, फॉर्म १६ / पगार पावती किंवा ITR",
+      "hi": "आय प्रमाण: आय प्रमाण पत्र, फॉर्म 16 / वेतन पर्ची या ITR"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply on scholarships.reliancefoundation.org and take the online aptitude test.",
+    "mr": "scholarships.reliancefoundation.org वर अर्ज करा.",
+    "hi": "scholarships.reliancefoundation.org पर आवेदन करें।"
+  },
+  "official_url": "https://scholarships.reliancefoundation.org/",
+  "guidelines_url": "https://scholarships.reliancefoundation.org/",
+  "application_window": {
+    "open_date": null,
+    "close_date": "2026-10-05",
+    "status": "closed",
+    "typical_window": "Usually August – October (2026-27 round closed 5 Oct 2026)"
+  },
+  "is_active": true,
+  "verification_status": "partial",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://scholarships.reliancefoundation.org/",
+    "https://www.ipu.ac.in/Pubinfo2026/nt030920261118.pdf"
+  ]
+}

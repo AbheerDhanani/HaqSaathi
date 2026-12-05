@@ -1,0 +1,145 @@
+{
+  "id": "nos-sc-overseas",
+  "name": {
+    "en": "National Overseas Scholarship for SC Students (NOS)",
+    "mr": "अनुसूचित जाती विद्यार्थ्यांसाठी राष्ट्रीय परदेशी शिष्यवृत्ती (NOS)",
+    "hi": "अनुसूचित जाति छात्रों हेतु राष्ट्रीय विदेश छात्रवृत्ति (NOS)"
+  },
+  "level": "central",
+  "state": "all",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "caste",
+    "merit"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Ministry of Social Justice and Empowerment",
+  "description": {
+    "en": "Full tuition, maintenance, visa and airfare for SC students admitted to a Master’s or PhD at a top-ranked foreign university.",
+    "mr": "परदेशी नामांकित विद्यापीठात पदव्युत्तर/PhD प्रवेश मिळालेल्या SC विद्यार्थ्यांना शुल्क, निर्वाह, व्हिसा व विमान भाडे.",
+    "hi": "विदेशी शीर्ष विश्वविद्यालय में मास्टर्स/PhD प्रवेश पाने वाले SC छात्रों को ट्यूशन, भरण-पोषण, वीज़ा और हवाई किराया।"
+  },
+  "eligible_castes": [
+    "SC"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": 35
+  },
+  "max_annual_income": 800000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "pg",
+          "phd"
+        ],
+        "label": {
+          "en": "Admitted to Master’s or PhD at a QS top-500 foreign university",
+          "mr": "परदेशी विद्यापीठात पदव्युत्तर/PhD प्रवेश",
+          "hi": "विदेशी विश्वविद्यालय में मास्टर्स/PhD प्रवेश"
+        }
+      },
+      {
+        "field": "last_exam_percentage",
+        "operator": "greater_than_or_equal",
+        "value": 60,
+        "label": {
+          "en": "At least 60% in the qualifying exam",
+          "mr": "पात्रता परीक्षेत किमान ६०%",
+          "hi": "योग्यता परीक्षा में कम से कम 60%"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": null,
+    "min": null,
+    "max": null,
+    "frequency": "annual",
+    "calculation_method": "Actual tuition fee + annual maintenance allowance (by country) + visa, medical insurance and economy airfare",
+    "notes": {
+      "en": "Full tuition plus maintenance allowance, visa fee, insurance and airfare, for the course duration.",
+      "mr": "पूर्ण शुल्क + निर्वाह भत्ता + व्हिसा व विमान भाडे.",
+      "hi": "पूरी ट्यूशन + भरण-पोषण भत्ता + वीज़ा और हवाई किराया।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": 125,
+    "uptake_tier": "low",
+    "dataset_source": "https://nosmsje.gov.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "Valid Caste / Category Certificate (and Caste Validity if required)",
+      "mr": "वैध जात प्रमाणपत्र (आणि आवश्यक असल्यास जात वैधता)",
+      "hi": "वैध जाति प्रमाण पत्र"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Unconditional admission offer from the foreign university",
+      "mr": "परदेशी विद्यापीठाचे बिनशर्त प्रवेश पत्र",
+      "hi": "विदेशी विश्वविद्यालय का बिना शर्त प्रवेश पत्र"
+    },
+    {
+      "en": "Passport",
+      "mr": "पासपोर्ट",
+      "hi": "पासपोर्ट"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply on nosmsje.gov.in during the yearly call for applications.",
+    "mr": "nosmsje.gov.in वर अर्ज करा.",
+    "hi": "nosmsje.gov.in पर आवेदन करें।"
+  },
+  "official_url": "https://nosmsje.gov.in/",
+  "guidelines_url": "https://nosmsje.gov.in/nosmsje/public/images/Scheme-guidelines-2025-26.pdf",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Usually February – March; check nosmsje.gov.in"
+  },
+  "is_active": true,
+  "verification_status": "verified",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://nosmsje.gov.in/nosmsje/public/images/Scheme-guidelines-2025-26.pdf",
+    "https://socialjustice.gov.in/schemes/28"
+  ]
+}

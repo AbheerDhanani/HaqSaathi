@@ -83,7 +83,7 @@ router.post('/auth/request-link', authLimiter, async (req, res) => {
     return res.status(502).json({ error: `Could not send the sign-in email. ${err.message}` });
   }
 
-  const isProd = process.env.NODE_ENV === 'production';
+  const isProd = process.env.NODE_ENV === 'production' || Boolean(process.env.VERCEL);
   if (!delivered && isProd) {
     return res.status(503).json({ error: 'Email sending is not set up on the server yet (RESEND_API_KEY or SENDGRID_API_KEY missing).' });
   }

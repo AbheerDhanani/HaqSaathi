@@ -31,7 +31,7 @@ import { runDeadlineReminderJob } from './services/reminderJob.js';
 export function createApp() {
   const app = express();
 
-  const isProd = process.env.NODE_ENV === 'production';
+  const isProd = process.env.NODE_ENV === 'production' || Boolean(process.env.VERCEL);
   app.disable('x-powered-by');
   app.use(
     helmet({

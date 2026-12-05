@@ -11,5 +11,14 @@
     "start:backend": "node backend/server.js",
     "dev:backend": "node --watch backend/server.js",
     "dev:frontend": "npm --prefix frontend run dev"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

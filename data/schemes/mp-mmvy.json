@@ -1,0 +1,151 @@
+{
+  "id": "mp-mmvy",
+  "name": {
+    "en": "Mukhyamantri Medhavi Vidyarthi Yojana (MMVY), Madhya Pradesh",
+    "mr": "मुख्यमंत्री मेधावी विद्यार्थी योजना (MMVY), मध्य प्रदेश",
+    "hi": "मुख्यमंत्री मेधावी विद्यार्थी योजना (MMVY), मध्य प्रदेश"
+  },
+  "level": "state",
+  "state": "Madhya Pradesh",
+  "applicable_districts": "all",
+  "category": "student",
+  "sub_categories": [
+    "merit",
+    "general"
+  ],
+  "benefit_type": "scholarship",
+  "ministry": "Department of Technical Education, Government of Madhya Pradesh",
+  "description": {
+    "en": "Pays admission and tuition fees for MP students with 70% (MP Board) or 85% (CBSE/ICSE) in Class 12 joining engineering, medical, law, degree or diploma courses.",
+    "mr": "१२वीत ७०% (MP बोर्ड) / ८५% (CBSE) असलेल्या मध्य प्रदेशच्या विद्यार्थ्यांचे प्रवेश व शिक्षण शुल्क.",
+    "hi": "12वीं में 70% (MP बोर्ड) या 85% (CBSE/ICSE) वाले MP छात्रों की प्रवेश व ट्यूशन फीस।"
+  },
+  "eligible_castes": [
+    "all"
+  ],
+  "disability_requirement": {
+    "required": false,
+    "min_percentage": null,
+    "independent_of_caste": true
+  },
+  "age_limit": {
+    "min": null,
+    "max": null
+  },
+  "max_annual_income": 600000,
+  "eligibility": {
+    "operator": "AND",
+    "rules": [
+      {
+        "field": "education_level",
+        "operator": "in",
+        "value": [
+          "iti_diploma",
+          "ug",
+          "professional"
+        ],
+        "label": {
+          "en": "Joining degree, professional or polytechnic diploma course",
+          "mr": "पदवी, व्यावसायिक किंवा पॉलिटेक्निक प्रवेश",
+          "hi": "डिग्री, व्यावसायिक या पॉलिटेक्निक प्रवेश"
+        }
+      },
+      {
+        "field": "last_exam_percentage",
+        "operator": "greater_than_or_equal",
+        "value": 70,
+        "label": {
+          "en": "Class 12: 70%+ (MP Board) or 85%+ (CBSE/ICSE)",
+          "mr": "१२वी: ७०%+ (MP बोर्ड) किंवा ८५%+ (CBSE)",
+          "hi": "12वीं: 70%+ (MP बोर्ड) या 85%+ (CBSE/ICSE)"
+        }
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "field": "existing_scholarship",
+      "operator": "boolean",
+      "value": true,
+      "label": {
+        "en": "Already receiving another government scholarship for the same course",
+        "mr": "याच अभ्यासक्रमासाठी आधीच दुसरी सरकारी शिष्यवृत्ती घेत आहे",
+        "hi": "इसी पाठ्यक्रम के लिए पहले से दूसरी सरकारी छात्रवृत्ति ले रहे हैं"
+      }
+    }
+  ],
+  "benefit": {
+    "amount": 100000,
+    "min": null,
+    "max": null,
+    "frequency": "annual",
+    "calculation_method": "Actual admission and tuition fee (caps apply for private colleges)",
+    "notes": {
+      "en": "Full admission and tuition fee for eligible courses. Income limit ₹6 lakh (₹8 lakh reported for SC/ST from 2023-24).",
+      "mr": "प्रवेश व शिक्षण शुल्क. उत्पन्न मर्यादा ₹६ लाख.",
+      "hi": "प्रवेश व ट्यूशन फीस। आय सीमा ₹6 लाख।"
+    }
+  },
+  "ranking_data": {
+    "annual_beneficiaries_approx": null,
+    "uptake_tier": "high",
+    "dataset_source": "https://scholarshipportal.mp.nic.in/"
+  },
+  "documents_required": [
+    {
+      "en": "Aadhaar Card (for OTR / e-KYC)",
+      "mr": "आधार कार्ड (OTR / ई-केवायसी साठी)",
+      "hi": "आधार कार्ड (OTR / ई-केवाईसी के लिए)"
+    },
+    {
+      "en": "State Domicile Certificate",
+      "mr": "रहिवासी दाखला (Domicile)",
+      "hi": "निवास प्रमाण पत्र (Domicile)"
+    },
+    {
+      "en": "Valid Family Income Certificate issued by Competent Authority",
+      "mr": "सक्षम अधिकाऱ्याने दिलेला वैध उत्पन्न दाखला",
+      "hi": "सक्षम प्राधिकारी द्वारा जारी वैध आय प्रमाण पत्र"
+    },
+    {
+      "en": "Previous Qualifying Examination Marksheet",
+      "mr": "मागील पात्रता परीक्षेची गुणपत्रिका",
+      "hi": "पिछली योग्यता परीक्षा की अंकसूची"
+    },
+    {
+      "en": "Current Institution Bonafide / Admission Proof & Fee Receipt",
+      "mr": "सध्याच्या संस्थेचे बोनाफाईड / प्रवेश पत्र आणि शुल्क पावती",
+      "hi": "वर्तमान संस्थान का बोनाफाइड / प्रवेश प्रमाण और शुल्क रसीद"
+    },
+    {
+      "en": "Aadhaar-seeded Bank Account Passbook (NPCI DBT active)",
+      "mr": "आधारशी जोडलेले बँक खाते पासबुक (NPCI DBT सक्रिय)",
+      "hi": "आधार से जुड़ा बैंक खाता पासबुक (NPCI DBT सक्रिय)"
+    },
+    {
+      "en": "Samagra ID",
+      "mr": "समग्र आयडी",
+      "hi": "समग्र आईडी"
+    }
+  ],
+  "how_to_apply": {
+    "en": "Apply on scholarshipportal.mp.nic.in (MMVY) with your Samagra ID.",
+    "mr": "समग्र आयडीसह scholarshipportal.mp.nic.in वर अर्ज करा.",
+    "hi": "समग्र आईडी के साथ scholarshipportal.mp.nic.in पर आवेदन करें।"
+  },
+  "official_url": "https://scholarshipportal.mp.nic.in/MedhaviChhatra/",
+  "guidelines_url": "https://scholarshipportal.mp.nic.in/MedhaviChhatra/",
+  "application_window": {
+    "open_date": null,
+    "close_date": null,
+    "status": "expected",
+    "typical_window": "Usually after admissions (August – December); check the MP scholarship portal"
+  },
+  "is_active": true,
+  "verification_status": "partial",
+  "last_verified_date": "2026-12-04",
+  "source_urls": [
+    "https://scholarshipportal.mp.nic.in/",
+    "https://www.myscheme.gov.in/schemes/mmvy"
+  ]
+}

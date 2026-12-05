@@ -4,8 +4,12 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // RUNTIME_STORE_PATH lets tests and hosts with a mounted disk choose where the JSON store lives.
+// On Vercel the code folder is read-only, so the store lives in /tmp there. /tmp is wiped whenever the
+// function restarts, so sign-ins and reminder settings do not last on Vercel: use a real database for that.
 const RUNTIME_DB_PATH = process.env.RUNTIME_STORE_PATH
   ? path.resolve(process.env.RUNTIME_STORE_PATH)
+  : process.env.VERCEL
+  ? '/tmp/haq-saathi-runtime-store.json'
   : path.resolve(__dirname, '../data/runtime-store.json');
 
 function ensureLocalStore() {
